@@ -23,7 +23,7 @@ by **Gergely Orosz**
 
 الكتاب مقسم إلى **5 أجزاء**، وفيهم **39 Challenge**.
 
-الملاحظات المتاحة حاليًا للتحديات 1 إلى 9. باقي التحديات لسه ملاحظاتها مش مضافة، وهتتحول لروابط لما ملفاتها تتضاف.
+الملاحظات المتاحة حاليًا للتحديات 1 إلى 12. باقي التحديات لسه ملاحظاتها مش مضافة، وهتتحول لروابط لما ملفاتها تتضاف.
 
 ## Part 1 — Challenges Due to the Nature of Mobile Applications
 
@@ -36,9 +36,9 @@ by **Gergely Orosz**
 7. [Offline Support](./07-offline-support.md)
 8. [Accessibility](./08-accessibility.md)
 9. [CI/CD & The Build Train](./09-ci-cd.md)
-10. Third-Party Libraries and SDKs
-11. Device and OS Fragmentation
-12. In-App Purchases
+10. [Third-Party Libraries and SDKs](./10-third-party-libraries.md)
+11. [Device and OS Fragmentation](./11-device-os-fragmentation.md)
+12. [In-App Purchases](./12-in-app-purchases.md)
 
 ---
 
@@ -130,3 +130,4 @@ by **Gergely Orosz**
 
  
  
+
